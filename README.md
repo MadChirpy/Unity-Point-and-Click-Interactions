@@ -9,7 +9,7 @@ Add the Interactable component to a GameObject with an Image, then add component
 Adding new interactions is very simple. 
 - Make a new class with the IInteractable interface.
 - Add the Interact method with your new interaction.
-```json
+```csharp
 public class DoSomethingOnClick : MonoBehaviour, IInteractable
 {
     void IInteractable.Interact()
